@@ -1,1 +1,1 @@
-Welcome to the Yggdrasil wiki!
+### [Сценарий](https://github.com/ernysent/Yggdrasil/wiki/Scenario)
